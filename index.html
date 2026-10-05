@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daryl B. Coston | Cloud Security Portfolio</title>
+  <meta name="description" content="Portfolio of Daryl B. Coston, Computer Technology student at Bowie State University focused on cloud and network security.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#home" class="brand">dbc<span class="cursor">_</span></a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="hero container">
+      <div class="hero-text">
+        <p class="eyebrow">$ whoami</p>
+        <h1>Daryl B. Coston</h1>
+        <p class="tagline">Aspiring Cloud Security Engineer. Computer Technology student at Bowie State University, graduating December 2026.</p>
+        <p class="intro">I like taking systems apart to see how they work, then putting them back together more securely. My work spans Linux hardening, network analysis, cloud hosting, and building things for real clients through my own business.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">See my work</a>
+          <a href="resume.html" class="btn btn-ghost">View resume</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="term-bar"><span></span><span></span><span></span></div>
+        <pre class="term"><code>focus      = ["cloud security", "networking", "linux"]
+school     = "Bowie State University"
+degree     = "B.S. Computer Technology"
+graduating = "Dec 2026"
+location   = "Clinton, MD"
+status     = <span class="ok">"open to entry-level roles"</span></code></pre>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container">
+      <h2 class="section-title"><span>01</span> About</h2>
+      <div class="about-grid">
+        <div>
+          <p>I am a Computer Technology major at Bowie State University with hands-on experience in networking, Linux and UNIX administration, Windows Server, virtualization, and secure coding. My goal is to work in cloud security, protecting the infrastructure that businesses now run on.</p>
+          <p>Outside of class I run <strong>Showroom Creative</strong>, a video production agency serving car dealerships and local businesses in the DC and Maryland area. Running a business taught me how to manage clients, scope projects, and ship on deadline, and it gave me a reason to build and host real websites.</p>
+          <p>I have also played trombone for over 12 years and serve as a section leader in Bowie State's Symphony of Soul marching band, where I coordinate with 70+ musicians under tight time pressure. That discipline carries straight into technical work.</p>
+        </div>
+        <div class="skills">
+          <h3>Skills</h3>
+          <div class="skill-group">
+            <h4>Security</h4>
+            <ul class="chips"><li>Packet analysis (Wireshark)</li><li>Intrusion detection</li><li>System hardening</li><li>Access control</li><li>Vulnerability mitigation</li><li>Security Onion</li></ul>
+          </div>
+          <div class="skill-group">
+            <h4>Systems and Networking</h4>
+            <ul class="chips"><li>Linux / UNIX</li><li>Windows Server</li><li>Hyper-V</li><li>TCP/IP</li><li>DNS / DHCP</li><li>Subnetting and routing</li></ul>
+          </div>
+          <div class="skill-group">
+            <h4>Code and Cloud</h4>
+            <ul class="chips"><li>Python</li><li>Java</li><li>SQL</li><li>HTML / CSS / JavaScript</li><li>AWS S3</li><li>Git / GitHub</li><li>Netlify</li></ul>
+          </div>
+          <div class="skill-group">
+            <h4>Education</h4>
+            <p class="small">B.S. Computer Technology, Bowie State University. Expected December 2026.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container">
+      <h2 class="section-title"><span>02</span> Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <p class="card-tag">Web / JavaScript</p>
+          <h3>This Portfolio + Chatbot</h3>
+          <p>A responsive portfolio built from scratch in HTML, CSS, and JavaScript with no frameworks. Includes a chatbot that uses lightweight NLP (tokenizing, stemming, synonym expansion, and typo-tolerant matching) to answer questions about me.</p>
+          <a class="card-link" href="https://github.com/costondb/portfolio" target="_blank" rel="noopener">View repo &rarr;</a>
+        </article>
+        <article class="card">
+          <p class="card-tag">Network Security</p>
+          <h3>Wireshark Traffic Analysis</h3>
+          <p>Captured live network traffic and analyzed DNS lookups, HTTP/HTTPS sessions, TCP handshakes, and UDP flows using display filters. Identified dominant protocols, top destinations, and DNS query volume, then summarized findings in an executive-level report.</p>
+          <span class="card-link muted">CTEC 445 coursework</span>
+        </article>
+        <article class="card">
+          <p class="card-tag">Cloud</p>
+          <h3>Static Website on AWS S3</h3>
+          <p>Created and deployed a static website hosted on Amazon S3, configuring bucket settings for public web hosting. A first step toward understanding cloud storage permissions and why misconfigured buckets are a common breach source.</p>
+          <span class="card-link muted">Personal project</span>
+        </article>
+        <article class="card">
+          <p class="card-tag">Business / Web</p>
+          <h3>Showroom Creative</h3>
+          <p>Founded a video production agency for car dealerships. Built the company website (HTML, deployed on Netlify with a custom domain) and a mobile-first landing page with lead capture and scheduling integration.</p>
+          <a class="card-link" href="https://showroomcreative.com" target="_blank" rel="noopener">Visit site &rarr;</a>
+        </article>
+        <article class="card">
+          <p class="card-tag">Systems</p>
+          <h3>Linux and Windows Server Labs</h3>
+          <p>Installed and administered Linux, UNIX, and Windows Server environments in Hyper-V virtual machines. Managed users and permissions, applied hardening steps, and configured DNS, DHCP, and routing.</p>
+          <span class="card-link muted">Bowie State coursework</span>
+        </article>
+        <article class="card">
+          <p class="card-tag">Hardware</p>
+          <h3>Custom PC Build</h3>
+          <p>Selected components for, assembled, and configured a personal desktop PC, including OS installation, driver setup, and BIOS configuration.</p>
+          <span class="card-link muted">Personal project</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- RESUME -->
+    <section id="resume" class="section container">
+      <h2 class="section-title"><span>03</span> Resume</h2>
+      <div class="resume-box">
+        <div>
+          <p>My full resume covers education, technical experience, work history, and leadership. Open it in the browser or download a PDF copy.</p>
+          <div class="hero-actions">
+            <a href="resume.html" class="btn btn-primary">View resume</a>
+            <a href="assets/Daryl_Coston_Resume.pdf" class="btn btn-ghost" download>Download PDF</a>
+          </div>
+        </div>
+        <figure class="qr-wrap">
+          <div id="qrcode" aria-label="QR code linking to this portfolio"></div>
+          <figcaption>Scan to open this portfolio</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section id="blog" class="section container">
+      <h2 class="section-title"><span>04</span> Blog</h2>
+      <div class="posts">
+        <details class="post">
+          <summary><span class="post-date">Sep 2026</span> What hosting a site on S3 taught me about cloud security</summary>
+          <p>When I first deployed a static site to Amazon S3, the hardest part was not uploading files. It was permissions. To serve a public website the bucket has to allow public reads, and that same setting is behind many real data leaks where companies accidentally exposed private files.</p>
+          <p>The lesson: separate public content from anything sensitive, use bucket policies that grant only <code>s3:GetObject</code> on the exact paths you intend, and keep "Block Public Access" turned on for every other bucket. Cloud security is mostly about getting the boring configuration right every single time.</p>
+        </details>
+        <details class="post">
+          <summary><span class="post-date">Oct 2026</span> Reading network traffic with Wireshark</summary>
+          <p>Capturing my own traffic in Wireshark showed how much a network reveals even when sites use HTTPS. The content is encrypted, but DNS queries, destination IPs, and TLS handshake details still show which services a device talks to and how often.</p>
+          <p>Filters like <code>dns</code>, <code>tcp.flags.syn == 1</code>, and <code>ip.addr == x.x.x.x</code> make it easy to cut through thousands of packets. For defenders, that visibility is exactly how unusual behavior, like a device beaconing to an unknown server, gets spotted.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container">
+      <h2 class="section-title"><span>05</span> Contact</h2>
+      <div class="contact-grid">
+        <div>
+          <p>Have a question, an opportunity, or just want to connect? Send a message and I will get back to you.</p>
+          <ul class="contact-list">
+            <li><span>Email</span><a href="mailto:costondb@gmail.com">costondb@gmail.com</a></li>
+            <li><span>Location</span>Clinton, MD</li>
+            <li><span>GitHub</span><a href="https://github.com/costondb" target="_blank" rel="noopener">github.com/costondb</a></li>
+          </ul>
+        </div>
+        <form id="contact-form" class="contact-form" novalidate>
+          <label>Name<input type="text" name="name" required autocomplete="name"></label>
+          <label>Email<input type="email" name="email" required autocomplete="email"></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>&copy; <span id="year"></span> Daryl B. Coston. Built with HTML, CSS, and JavaScript.</p>
+  </footer>
+
+  <!-- CHATBOT -->
+  <button class="chat-launcher" aria-label="Open chat" aria-expanded="false">
+    <span class="chat-launcher-icon">?</span><span class="chat-launcher-text">Ask about Daryl</span>
+  </button>
+  <section class="chat" aria-label="Chatbot" hidden>
+    <header class="chat-head">
+      <div><strong>DarylBot</strong><span>Ask me about Daryl</span></div>
+      <button class="chat-close" aria-label="Close chat">&times;</button>
+    </header>
+    <div class="chat-log" aria-live="polite"></div>
+    <div class="chat-suggest"></div>
+    <form class="chat-form">
+      <input type="text" class="chat-input" placeholder="Type a question..." aria-label="Your question" autocomplete="off">
+      <button type="submit" aria-label="Send">&rarr;</button>
+    </form>
+  </section>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="chatbot.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

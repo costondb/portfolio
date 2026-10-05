@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume | Daryl B. Coston</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink: #16202b; --muted: #55657a; --accent: #138a5e; --line: #d9e0e8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #eef2f6; font-family: "Space Grotesk", system-ui, sans-serif; color: var(--ink); line-height: 1.45; }
+    .toolbar { display: flex; gap: 10px; justify-content: center; padding: 16px; flex-wrap: wrap; }
+    .toolbar a, .toolbar button { font: inherit; font-weight: 600; padding: 10px 18px; border-radius: 999px; border: 1px solid var(--accent); background: #fff; color: var(--accent); cursor: pointer; text-decoration: none; }
+    .toolbar .primary { background: var(--accent); color: #fff; }
+    .page { width: min(850px, 100% - 32px); margin: 0 auto 40px; background: #fff; padding: 48px 56px; box-shadow: 0 10px 40px rgba(0,0,0,.08); }
+    header { display: flex; justify-content: space-between; gap: 24px; border-bottom: 2px solid var(--ink); padding-bottom: 14px; margin-bottom: 18px; }
+    h1 { margin: 0; font-size: 2rem; }
+    .contact { color: var(--muted); font-size: .9rem; margin-top: 4px; }
+    .contact a { color: var(--muted); }
+    #qr { text-align: center; font-size: .7rem; color: var(--muted); }
+    #qr img, #qr canvas { margin: 0 auto 2px; }
+    h2 { font-size: .85rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); border-bottom: 1px solid var(--line); padding-bottom: 4px; margin: 20px 0 10px; }
+    p { margin: 0 0 8px; }
+    .row { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .row strong { font-weight: 700; }
+    .date { color: var(--muted); font-size: .9rem; white-space: nowrap; }
+    ul { margin: 4px 0 12px; padding-left: 20px; }
+    li { margin-bottom: 3px; font-size: .95rem; }
+    .skills p { font-size: .95rem; }
+    .skills strong { display: inline-block; min-width: 150px; }
+    @media (max-width: 600px) { .page { padding: 28px 20px; } header { flex-direction: column; } }
+    @media print {
+      body { background: #fff; }
+      .toolbar { display: none; }
+      .page { box-shadow: none; padding: 0; width: 100%; margin: 0; }
+      @page { margin: .5in; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html">&larr; Back to portfolio</a>
+    <a href="assets/Daryl_Coston_Resume.pdf" download class="primary">Download PDF</a>
+    <button onclick="window.print()">Print</button>
+  </div>
+
+  <main class="page">
+    <header>
+      <div>
+        <h1>Daryl B. Coston</h1>
+        <div class="contact">Clinton, MD &bull; (301) 609-0318 &bull; <a href="mailto:costondb@gmail.com">costondb@gmail.com</a></div>
+        <div class="contact">Portfolio: <span id="site-url"></span></div>
+      </div>
+      <div id="qr"></div>
+    </header>
+
+    <h2>Summary</h2>
+    <p>Computer Technology student at Bowie State University pursuing a career as a Cloud Security Engineer. Hands-on experience with network traffic analysis, Linux and Windows Server administration, system hardening, and secure coding, plus real-world client and web experience from founding a video production business. Seeking an entry-level IT or cybersecurity role or internship.</p>
+
+    <h2>Education</h2>
+    <div class="row"><strong>Bowie State University, B.S. in Computer Technology</strong><span class="date">Expected Dec 2026</span></div>
+    <p style="font-size:.95rem">Relevant coursework: Fundamentals of Cryptography and Applications (CTEC 445), Case Studies in Computer Security (CTEC 450), network security, Linux/UNIX and Windows Server administration, secure coding in Java and Python</p>
+
+    <h2>Technical Skills</h2>
+    <div class="skills">
+      <p><strong>Security:</strong> Wireshark packet analysis, intrusion detection and prevention, access control, system hardening, vulnerability mitigation, Security Onion</p>
+      <p><strong>Systems:</strong> Linux, UNIX, Windows Server, Hyper-V, virtual machines</p>
+      <p><strong>Networking:</strong> TCP/IP, DNS, DHCP, routing, subnetting</p>
+      <p><strong>Programming:</strong> Python, Java, SQL, HTML, CSS, JavaScript, Git/GitHub</p>
+      <p><strong>Cloud and Web:</strong> AWS S3 static hosting, GitHub Pages, Netlify, custom domains</p>
+    </div>
+
+    <h2>Projects</h2>
+    <div class="row"><strong>Personal Portfolio with NLP Chatbot</strong><span class="date">2026</span></div>
+    <ul>
+      <li>Built a responsive portfolio site in HTML, CSS, and JavaScript, hosted on GitHub Pages with documented source code</li>
+      <li>Wrote a chatbot from scratch using tokenization, stemming, synonym expansion, and Levenshtein typo matching</li>
+    </ul>
+    <div class="row"><strong>Wireshark Network Traffic Analysis</strong><span class="date">2026</span></div>
+    <ul>
+      <li>Captured and filtered live traffic (DNS, HTTP/HTTPS, TCP handshakes, UDP) to profile protocols and destinations</li>
+      <li>Summarized findings and potential security risks in an executive-level report</li>
+    </ul>
+    <div class="row"><strong>Static Website on AWS S3</strong><span class="date">Personal</span></div>
+    <ul>
+      <li>Deployed a static site on Amazon S3 and configured bucket permissions for public web hosting</li>
+    </ul>
+    <div class="row"><strong>Server and Network Labs</strong><span class="date">Coursework</span></div>
+    <ul>
+      <li>Installed and administered Linux, UNIX, and Windows Server in Hyper-V; managed users, permissions, and hardening</li>
+      <li>Configured DNS, DHCP, routing, and subnetting; analyzed OS vulnerabilities and applied mitigations</li>
+    </ul>
+
+    <h2>Experience</h2>
+    <div class="row"><strong>Founder, Showroom Creative LLC</strong><span class="date">Summer 2026 to Present</span></div>
+    <ul>
+      <li>Run a video production agency serving car dealerships, restaurants, and real estate in the DC/Maryland area</li>
+      <li>Built and deployed the company website (HTML, Netlify, custom domain) and a mobile-first lead capture landing page</li>
+      <li>Manage client proposals, contracts, pricing, and a team of two contractors</li>
+    </ul>
+    <div class="row"><strong>Delivery Driver, Uber Eats</strong><span class="date">Dec 2025 to Present</span></div>
+    <div class="row"><strong>Delivery Driver, DoorDash</strong><span class="date">Aug 2024 to Dec 2025</span></div>
+    <ul>
+      <li>Manage an independent schedule and route planning while delivering reliable, on-time service</li>
+    </ul>
+    <div class="row"><strong>Crew Member, McDonald's (GCGC Fair, Brandywine)</strong><span class="date">Nov 2021 to Aug 2024</span></div>
+    <ul>
+      <li>Delivered customer service in a high-volume environment; operated POS systems and handled cash accurately</li>
+    </ul>
+    <div class="row"><strong>Junior Referee, Southern MD Youth Flag Football League</strong><span class="date">Oct 2021 to Nov 2021</span></div>
+    <div class="row"><strong>Clean County Cadet, Prince George's County Summer Youth Employment</strong><span class="date">Summer 2019</span></div>
+
+    <h2>Leadership and Activities</h2>
+    <ul>
+      <li><strong>Section Leader (Trombone), Bowie State Symphony of Soul:</strong> lead a section within a 70+ member award-winning ensemble; 16+ hours per week of rehearsals and performances</li>
+      <li><strong>Member, IGNITE:</strong> Black male empowerment organization promoting character, culture, and community engagement through mentorship and service</li>
+      <li>Multiple athletic championships (baseball, flag football); community volunteer and long-distance fitness events</li>
+    </ul>
+
+    <h2>Certifications and Training</h2>
+    <ul>
+      <li>Youth Tech Immersion Program (3D Printing, Cybersecurity, Web Development)</li>
+      <li>Certificate of Work Ethic Proficiency; Financial Literacy Program; Teen Entrepreneurs and Career Exploration Program</li>
+    </ul>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script>
+    (function () {
+      var override = new URLSearchParams(location.search).get("site");
+      var base = override || (location.protocol.indexOf("http") === 0
+        ? location.origin + location.pathname.replace(/resume\.html$/, "")
+        : "");
+      var urlEl = document.getElementById("site-url");
+      urlEl.textContent = base || "(published site URL)";
+      if (base && window.QRCode) {
+        new QRCode(document.getElementById("qr"), { text: base, width: 84, height: 84 });
+        document.getElementById("qr").insertAdjacentHTML("beforeend", "<div>Scan for portfolio</div>");
+      }
+    })();
+  </script>
+</body>
+</html>
