@@ -39,7 +39,7 @@
       </div>
       <div class="hero-card">
         <div class="term-bar"><span></span><span></span><span></span></div>
-        <pre class="term"><code>focus      = ["cloud security", "networking", "linux"]
+        <pre class="term"><code>focus      = ["cloud security", "azure", "networking", "linux"]
 school     = "Bowie State University"
 degree     = "B.S. Computer Technology"
 graduating = "Dec 2026"
@@ -53,7 +53,7 @@ status     = <span class="ok">"open to entry-level roles"</span></code></pre>
       <h2 class="section-title"><span>01</span> About</h2>
       <div class="about-grid">
         <div>
-          <p>I am a Computer Technology major at Bowie State University with hands-on experience in networking, Linux and UNIX administration, Windows Server, virtualization, and secure coding. My goal is to work in cloud security, protecting the infrastructure that businesses now run on.</p>
+          <p>I am a Computer Technology major at Bowie State University with hands-on experience in Microsoft Azure, networking, Linux and UNIX administration, Windows Server, virtualization, and secure coding. My goal is to work in cloud security, protecting the infrastructure that businesses now run on.</p>
           <p>Outside of class I run <strong>Showroom Creative</strong>, a video production agency serving car dealerships and local businesses in the DC and Maryland area. Running a business taught me how to manage clients, scope projects, and ship on deadline, and it gave me a reason to build and host real websites.</p>
           <p>I have also played trombone for over 12 years and serve as a section leader in Bowie State's Symphony of Soul marching band, where I coordinate with 70+ musicians under tight time pressure. That discipline carries straight into technical work.</p>
         </div>
@@ -68,8 +68,12 @@ status     = <span class="ok">"open to entry-level roles"</span></code></pre>
             <ul class="chips"><li>Linux / UNIX</li><li>Windows Server</li><li>Hyper-V</li><li>TCP/IP</li><li>DNS / DHCP</li><li>Subnetting and routing</li></ul>
           </div>
           <div class="skill-group">
-            <h4>Code and Cloud</h4>
-            <ul class="chips"><li>Python</li><li>Java</li><li>SQL</li><li>HTML / CSS / JavaScript</li><li>AWS S3</li><li>Git / GitHub</li><li>Netlify</li></ul>
+            <h4>Cloud</h4>
+            <ul class="chips"><li>Microsoft Azure</li><li>VNets and peering</li><li>NSGs</li><li>Azure Functions</li><li>RBAC and managed identities</li><li>Azure Monitor</li><li>Azure CLI</li><li>AWS S3</li></ul>
+          </div>
+          <div class="skill-group">
+            <h4>Code</h4>
+            <ul class="chips"><li>Python</li><li>Java</li><li>JavaScript (Node.js)</li><li>SQL</li><li>Bash</li><li>HTML / CSS</li><li>Git / GitHub</li><li>Netlify</li></ul>
           </div>
           <div class="skill-group">
             <h4>Education</h4>
@@ -83,6 +87,12 @@ status     = <span class="ok">"open to entry-level roles"</span></code></pre>
     <section id="projects" class="section container">
       <h2 class="section-title"><span>02</span> Projects</h2>
       <div class="cards">
+        <article class="card">
+          <p class="card-tag">Cloud Security / Azure</p>
+          <h3>Multi-Network Azure Environment</h3>
+          <p>Cloud Computing capstone. Built three Azure virtual networks with NSGs that limit SSH to a single IP with key-only login, then connected them with two-way VNet peering and verified private routing. Deployed a key-protected serverless API on Azure Functions, wrote a least-privilege custom RBAC role for a managed identity, and set up an Azure Monitor alert that I tested end to end.</p>
+          <span class="card-link muted">CTEC 475 capstone</span>
+        </article>
         <article class="card">
           <p class="card-tag">Web / JavaScript</p>
           <h3>This Portfolio + Chatbot</h3>

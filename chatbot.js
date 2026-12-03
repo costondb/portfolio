@@ -27,7 +27,7 @@
     },
     {
       id: "about",
-      keywords: ["who", "daryl", "about", "yourself", "introduce", "background", "bio"],
+      keywords: ["who", "daryl", "yourself", "introduce", "background", "bio"],
       answer: "Daryl B. Coston is a Computer Technology student at Bowie State University, graduating in December 2026. He's working toward a career as a Cloud Security Engineer and also runs Showroom Creative, a video production agency.",
       more: "He's from Clinton, Maryland, has 12+ years of trombone experience, and is a section leader in Bowie State's Symphony of Soul marching band.",
     },
@@ -35,12 +35,12 @@
       id: "education",
       keywords: ["school", "college", "university", "degree", "major", "study", "education", "graduate", "bowie", "class", "course", "gpa"],
       answer: "Daryl is earning a B.S. in Computer Technology at Bowie State University, with expected graduation in December 2026.",
-      more: "His coursework covers network security, Linux/UNIX administration, Windows Server, TCP/IP networking, secure coding in Java and Python, cryptography, and computer security case studies.",
+      more: "His coursework includes a Cloud Computing capstone (CTEC 475), network security, Linux/UNIX administration, Windows Server, TCP/IP networking, secure coding in Java and Python, cryptography, and computer security case studies.",
     },
     {
       id: "skills",
       keywords: ["skill", "good", "tech", "technology", "tool", "stack", "abilities", "expertise", "proficient"],
-      answer: "Daryl's core skills:\n• Security: packet analysis (Wireshark), intrusion detection, system hardening, access control\n• Systems: Linux, UNIX, Windows Server, Hyper-V\n• Networking: TCP/IP, DNS, DHCP, routing, subnetting\n• Code: Python, Java, SQL, HTML/CSS/JavaScript\n• Cloud: AWS S3 static hosting",
+      answer: "Daryl's core skills:\n• Security: packet analysis (Wireshark), intrusion detection, system hardening, access control\n• Systems: Linux, UNIX, Windows Server, Hyper-V\n• Networking: TCP/IP, DNS, DHCP, routing, subnetting\n• Code: Python, Java, JavaScript (Node.js), SQL, Bash, HTML/CSS\n• Cloud: Microsoft Azure (VNets, NSGs, peering, Functions, RBAC, Monitor), AWS S3",
     },
     {
       id: "languages",
@@ -55,14 +55,15 @@
     },
     {
       id: "cloud",
-      keywords: ["cloud", "aws", "amazon", "s3", "azure", "host", "deploy", "netlify"],
-      answer: "Daryl deployed a static website on AWS S3 and hosts his business site on Netlify. His career goal is cloud security: protecting the infrastructure companies run on.",
+      keywords: ["cloud", "aws", "amazon", "s3", "azure", "capstone", "vnet", "rbac", "serverless", "host", "deploy", "netlify"],
+      answer: "Daryl's biggest cloud project is his Cloud Computing capstone in Microsoft Azure: three virtual networks with locked-down NSGs and VNet peering, a serverless API on Azure Functions, a least-privilege custom RBAC role for a managed identity, and Azure Monitor alerting. He has also hosted a static site on AWS S3. His career goal is cloud security.",
+      more: "In the capstone he restricted SSH to a single /32 with key-only login, verified routing before and after peering, confirmed the API returned 200, 400, and 401 correctly, and tested that his custom role allowed the right actions and returned 403 for everything else.",
     },
     {
       id: "projects",
       keywords: ["project", "built", "build", "make", "made", "portfolio", "create", "github", "repo"],
-      answer: "Some of Daryl's projects:\n• This portfolio and chatbot (HTML/CSS/JS)\n• Wireshark network traffic analysis\n• Static website on AWS S3\n• Showroom Creative company website and landing page\n• Linux and Windows Server labs in Hyper-V\n• A custom-built desktop PC",
-      more: "Scroll to the Projects section for details on each one, or ask me about a specific one like 'AWS' or 'Wireshark'.",
+      answer: "Some of Daryl's projects:\n• Multi-network Azure environment (cloud capstone)\n• This portfolio and chatbot (HTML/CSS/JS)\n• Wireshark network traffic analysis\n• Static website on AWS S3\n• Showroom Creative company website and landing page\n• Linux and Windows Server labs in Hyper-V\n• A custom-built desktop PC",
+      more: "Scroll to the Projects section for details on each one, or ask me about a specific one like 'Azure' or 'Wireshark'.",
     },
     {
       id: "business",
