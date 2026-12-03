@@ -28,13 +28,13 @@
     {
       id: "about",
       keywords: ["who", "daryl", "yourself", "introduce", "background", "bio"],
-      answer: "Daryl B. Coston is a Computer Technology student at Bowie State University, graduating in December 2026. He's working toward a career as a Cloud Security Engineer and also runs Showroom Creative, a video production agency.",
+      answer: "Daryl B. Coston is a Computer Technology student at Bowie State University, graduating in May 2027. He's working toward a career as a Cloud Security Engineer and also runs Showroom Creative, a video production agency.",
       more: "He's from Clinton, Maryland, has 12+ years of trombone experience, and is a section leader in Bowie State's Symphony of Soul marching band.",
     },
     {
       id: "education",
       keywords: ["school", "college", "university", "degree", "major", "study", "education", "graduate", "bowie", "class", "course", "gpa"],
-      answer: "Daryl is earning a B.S. in Computer Technology at Bowie State University, with expected graduation in December 2026.",
+      answer: "Daryl is earning a B.S. in Computer Technology at Bowie State University, with expected graduation in May 2027.",
       more: "His coursework includes a Cloud Computing capstone (CTEC 475), network security, Linux/UNIX administration, Windows Server, TCP/IP networking, secure coding in Java and Python, cryptography, and computer security case studies.",
     },
     {
