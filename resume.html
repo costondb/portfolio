@@ -55,22 +55,31 @@
     </header>
 
     <h2>Summary</h2>
-    <p>Computer Technology student at Bowie State University pursuing a career as a Cloud Security Engineer. Hands-on experience with network traffic analysis, Linux and Windows Server administration, system hardening, and secure coding, plus real-world client and web experience from founding a video production business. Seeking an entry-level IT or cybersecurity role or internship.</p>
+    <p>Computer Technology student at Bowie State University pursuing a career as a Cloud Security Engineer. Hands-on experience building and securing Microsoft Azure environments (virtual networks, peering, serverless, role-based access control, and monitoring), network traffic analysis, Linux and Windows Server administration, system hardening, and secure coding, plus real-world client and web experience from founding a video production business. Seeking an entry-level IT, cloud, or cybersecurity role or internship.</p>
 
     <h2>Education</h2>
     <div class="row"><strong>Bowie State University, B.S. in Computer Technology</strong><span class="date">Expected Dec 2026</span></div>
-    <p style="font-size:.95rem">Relevant coursework: Fundamentals of Cryptography and Applications (CTEC 445), Case Studies in Computer Security (CTEC 450), network security, Linux/UNIX and Windows Server administration, secure coding in Java and Python</p>
+    <p style="font-size:.95rem">Relevant coursework: Cloud Computing (CTEC 475, capstone), Fundamentals of Cryptography and Applications (CTEC 445), Case Studies in Computer Security (CTEC 450), network security, Linux/UNIX and Windows Server administration, secure coding in Java and Python</p>
 
     <h2>Technical Skills</h2>
     <div class="skills">
-      <p><strong>Security:</strong> Wireshark packet analysis, intrusion detection and prevention, access control, system hardening, vulnerability mitigation, Security Onion</p>
+      <p><strong>Cloud:</strong> Microsoft Azure (VNets, subnets, NSGs, VNet peering, virtual machines, Azure Functions, Azure SQL, storage accounts, RBAC custom roles, managed identities, Azure Monitor alerts), Azure CLI and Cloud Shell, AWS S3 static hosting</p>
+      <p><strong>Security:</strong> Wireshark packet analysis, intrusion detection and prevention, least-privilege access control, system hardening, vulnerability mitigation, Security Onion</p>
       <p><strong>Systems:</strong> Linux, UNIX, Windows Server, Hyper-V, virtual machines</p>
-      <p><strong>Networking:</strong> TCP/IP, DNS, DHCP, routing, subnetting</p>
-      <p><strong>Programming:</strong> Python, Java, SQL, HTML, CSS, JavaScript, Git/GitHub</p>
-      <p><strong>Cloud and Web:</strong> AWS S3 static hosting, GitHub Pages, Netlify, custom domains</p>
+      <p><strong>Networking:</strong> TCP/IP, DNS, DHCP, routing, subnetting and CIDR planning</p>
+      <p><strong>Programming:</strong> Python, Java, JavaScript (Node.js), SQL, Bash, HTML, CSS, Git/GitHub</p>
+      <p><strong>Web:</strong> GitHub Pages, Netlify, custom domains</p>
     </div>
 
     <h2>Projects</h2>
+    <div class="row"><strong>Multi-Network Azure Environment (Cloud Computing Capstone)</strong><span class="date">2026</span></div>
+    <ul>
+      <li>Built three Azure virtual networks with non-overlapping address spaces and network security groups that restrict SSH to a single /32 with key-only login</li>
+      <li>Configured two-way VNet peering and validated private-IP routing with effective route tables and ping/SSH tests before and after peering</li>
+      <li>Deployed a serverless HTTP API on Azure Functions (Node.js) with function-key authentication and Application Insights; verified 200, 400, and 401 responses</li>
+      <li>Wrote a least-privilege custom RBAC role for storage and Azure SQL, assigned it to a managed identity, and verified allowed actions and 403 AuthorizationFailed denials</li>
+      <li>Configured an Azure Monitor alert, tested it with a controlled workload (fired and auto-resolved), and troubleshot region policy, quota, and capacity errors using the Azure CLI</li>
+    </ul>
     <div class="row"><strong>Personal Portfolio with NLP Chatbot</strong><span class="date">2026</span></div>
     <ul>
       <li>Built a responsive portfolio site in HTML, CSS, and JavaScript, hosted on GitHub Pages with documented source code</li>
